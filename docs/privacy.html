@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="How LawnSignal handles account information, lawn photos, Apple subscriptions, optional analytics and privacy requests." name="description"/>
+<title>Privacy Policy | LawnSignal</title>
+<style>
+    *{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#07140b;color:#e2e8f0;line-height:1.75}nav,footer{padding:20px 24px;border-bottom:1px solid #264232}.container{max-width:800px;margin:auto;padding:40px 24px 64px}h1{font-size:34px;line-height:1.2}h2{font-size:21px;margin-top:34px;color:#fff}p{color:#bbccbf}a{color:#82eaa6;text-underline-offset:4px}a:focus-visible{outline:3px solid #82eaa6;outline-offset:4px}.date{font-size:14px;color:#a4b4a8}.note{padding:18px;border:1px solid #375b42;border-radius:12px;background:#102a18}footer{max-width:800px;margin:auto;border-bottom:0;border-top:1px solid #264232}footer a{display:inline-block;min-height:44px;margin-right:20px}strong{color:#fff}
+  </style>
+</head>
+<body>
+<nav aria-label="Main navigation"><a href="./">LawnSignal / LawnAI</a></nav>
+<main class="container">
+<h1>Privacy Policy</h1>
+<p class="date">Updated September 17, 2026</p>
+<p>This notice describes LawnSignal, also previously branded LawnAI, from ClearPass Technologies, LLC. It explains the information used to provide account access, AI-assisted lawn assessments and Apple-managed subscriptions. References to optional analytics and the LawnSignal-specific deletion flow describe the rebuilt app; controls in older releases may differ.</p>
+<h2>Account and saved assessment information</h2>
+<p>When you create an account, Supabase Auth processes your email address and password and provides the identifiers and session credentials needed to sign in. LawnSignal does not include your password in analytics. The service stores assessment history, including the identified problem, likely cause, treatment suggestions, prevention notes and timestamps, under your authenticated account. We use this information to provide and recover your saved history, not to advertise to you.</p>
+<h2>Lawn photos and AI consent</h2>
+<div class="note"><p>Before an assessment, the rebuilt app identifies <strong>Supabase and OpenAI</strong> as the services that process your selected photo and asks for your consent. You may cancel instead. You can still browse the free care checklist without sending a photo.</p></div>
+<p>The app requests camera or photo-library access only when you choose the corresponding action. A selected image is resized and sent over HTTPS through the authenticated Supabase function to OpenAI for analysis. Avoid including people, addresses, documents or other private details in a lawn photo. The current diagnosis endpoint does not deliberately create a permanent server photo archive, and the history table stores assessment text rather than the submitted image. Original photos and temporary image files may remain on your device under its own storage controls. Service providers may retain operational or abuse-monitoring records under their own policies; we do not promise immediate deletion from every provider system.</p>
+<h2>Apple subscriptions</h2>
+<p>Apple processes purchases, renewals, trials and payment information. The app sends signed transaction information to the LawnSignal receipt-verification service, which stores account-linked transaction identifiers, product, environment, status, expiration and verification times to determine access and prevent misuse. We do not store your payment-card details. The offer, localized price, billing period and any eligible introductory trial are displayed by Apple before purchase. Current new membership offers in the rebuilt iOS app are weekly; existing Apple subscriptions remain governed by their purchase terms.</p>
+<h2>Optional Firebase and Mixpanel analytics</h2>
+<p>In the rebuilt app, optional usage analytics are <strong>off by default</strong>. You can enable or disable them in Settings. With permission, an existing LawnSignal server relay sends a limited set of feature events to Google Analytics for Firebase and Mixpanel using a pseudonymous installation identifier and session identifier. Events describe categories such as screen name, purchase result, or error category, along with limited app/device context. The client does not place email addresses, passwords, lawn photos, assessment text or purchase tokens in these events.</p>
+<p>Disabling analytics stops new optional client events and clears the local analytics identifiers. It does not retroactively remove provider records already received. Contact us about applicable access or deletion requests. Essential authentication, receipt verification and service-security requests continue independently of this optional setting. We do not use this feature for cross-app advertising tracking.</p>
+<h2>Local storage and security</h2>
+<p>The app stores session state, preferences, consent choices and the free care checklist on your device. Supabase stores the account-linked cloud data described above. Network services also necessarily receive technical request information, such as IP address and device/network headers, for delivery, reliability and security. We use HTTPS and authenticated, account-scoped access controls, but no service can guarantee absolute security. Retention depends on account use, legitimate security needs, provider backups and applicable obligations rather than a single guaranteed deletion deadline.</p>
+<h2>Deleting LawnSignal data and shared accounts</h2>
+<p>In the rebuilt app, open <strong>Settings → Delete LawnSignal Account</strong> and confirm the permanent deletion. The LawnSignal-specific endpoint authenticates you and removes your LawnSignal diagnosis history and entitlement records. It confirms completion before the app clears local account data and signs you out.</p>
+<p>Supabase authentication may also support other ClearPass apps. The deletion service checks for associated records outside LawnSignal and retained storage objects. If it finds shared references, it preserves the shared sign-in identity and other apps' data while removing LawnSignal's own records; the app explicitly reports that result. If the identity is unshared and the checks confirm it is safe, the identity is removed in the same database transaction. If a safety check fails, the app reports failure rather than claiming deletion. Contact support for requests affecting a shared identity or provider-retained records.</p>
+<p><strong>Deleting app data does not cancel an Apple subscription.</strong> Manage or cancel it separately in <a href="https://apps.apple.com/account/subscriptions">Apple subscription settings</a>. Apple may retain transaction and payment records under its own terms.</p>
+<h2>Service providers and your choices</h2>
+<p>Our relevant providers are <a href="https://supabase.com/privacy">Supabase</a> for authentication, data and server functions; <a href="https://openai.com/policies/privacy-policy/">OpenAI</a> for photo analysis; <a href="https://www.apple.com/legal/privacy/">Apple</a> for distribution and purchases; and, when you opt in, <a href="https://policies.google.com/privacy">Google/Firebase</a> and <a href="https://mixpanel.com/legal/privacy-policy/">Mixpanel</a> for usage analytics. Provider processing may occur outside your location. We do not sell your personal information or use lawn photos for advertising.</p>
+<p>You can decline AI processing, leave optional analytics disabled, manage device permissions, request correction or a copy of identifiable account data, and use the account-deletion flow. Contact the support address below if a control is unavailable or your request concerns an older app version.</p>
+<h2>Children and changes</h2>
+<p>LawnSignal is not intended for children under 13. We do not knowingly collect their information. Contact us if you believe a child has supplied personal information. We may update this notice as the app changes and will identify updates by the date above.</p>
+<h2>Contact</h2>
+<p>Privacy and support requests: <a href="mailto:support@lawnai.io">support@lawnai.io</a>. Please identify LawnSignal in your request and do not email your password, Apple payment credentials or authentication tokens.</p>
+</main>
+<footer><a href="./">Home</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a><p>© 2026 ClearPass Technologies, LLC — LawnSignal</p></footer>
+</body>
+</html>
+
